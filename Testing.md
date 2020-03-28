@@ -1,6 +1,7 @@
-To run Jacoco for test coverage, run the following:
+To run Jacoco for test coverage, ensure the following:
 
-`gradlew jacocoTestReport`
+- Your phone/emulator is connected (this is required for instrumented tests)
+- Execute `gradlew jacocoTestReport` in the root of the project
 
 This command runs unit tests and integration tests in order to get the code coverage for the whole project.
 
