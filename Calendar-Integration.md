@@ -1,4 +1,4 @@
-This application allows a user to integrate their Android calendar, in order to get easy directions to their next class. This is done according to a specific format in order to allow the application to understand the information about the next class.
+This application allows a user to integrate their Android calendar, using the default calendar app, in order to get easy directions to their next class. This is done according to a specific format in order to allow the application to understand the information about the next class.
 
 
 ### Calendar Event Format
