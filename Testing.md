@@ -10,7 +10,7 @@ Known errors:
 
 Gradle does not currently support JDK 14. Make sure that your JDK version is not 14. https://github.com/gradle/gradle/issues/10248
 
-#System testing
+# System testing
 
 To run system tests, you must first have an emulator/connected device. The tests will run on this. Ensure to have an event in your Google Calendar in the Android app with a location `H-9, 937` within the upcoming hour. The format is specified in the Calendar integration wiki page.
 
