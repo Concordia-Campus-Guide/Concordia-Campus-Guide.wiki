@@ -16,5 +16,6 @@ To run system tests, you must first have an emulator/connected device. The tests
 
 * Ensure to have an event in your Google Calendar in the Android app with a location `H-9, 937` within the upcoming hour. The format is specified in the Calendar integration wiki page.
 * Also ensure to put the location of your Android emulator to `Concordia University`
+* Ensure that accessibility is turned off
 
 Then, right click the androidTest folder in Android Studio. Click run all tests.
